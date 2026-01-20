@@ -35,6 +35,19 @@ npm run seed
 npm run dev
 ```
 
+## Hosting (Vercel)
+1) Push this repo to GitHub.
+2) Import the project in Vercel and set environment variables from `.env.example`.
+   - DATABASE_URL should point to a hosted Postgres instance.
+   - NEXTAUTH_URL should be your Vercel domain.
+3) Deploy. Prisma Client is generated via the `postinstall` script.
+
+Notes:
+- Resume uploads on Vercel use `/tmp/uploads` (ephemeral). For production,
+  swap `saveUpload` to S3 or another durable store.
+- Job alert cron is configured in `vercel.json` to run daily at 9am UTC.
+  If you set CRON_SECRET, call `/api/cron/job-alerts?secret=YOUR_SECRET`.
+
 ## Demo accounts
 - admin@demo.com / Admin12345!
 - recruiter@demo.com / Recruiter12345!

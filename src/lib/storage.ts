@@ -1,7 +1,8 @@
 import path from "path";
 import { promises as fs } from "fs";
 
-const uploadDir = process.env.UPLOAD_DIR ?? "./uploads";
+const uploadDir =
+  process.env.UPLOAD_DIR ?? (process.env.VERCEL ? "/tmp/uploads" : "./uploads");
 
 export const allowedResumeTypes = [
   "application/pdf",
