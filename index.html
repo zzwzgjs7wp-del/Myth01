@@ -1,0 +1,289 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>JobBridge - Find work with clarity and support</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header">
+      <div class="container header-content">
+        <div class="logo">JobBridge</div>
+        <nav class="main-nav" aria-label="Primary">
+          <a href="#how">How we help</a>
+          <a href="#finder">Find jobs</a>
+          <a href="#resources">Resources</a>
+          <a href="#support">Support</a>
+        </nav>
+        <a class="btn primary" href="#support">Get coaching</a>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="hero">
+        <div class="container hero-grid">
+          <div>
+            <p class="eyebrow">Your job search home base</p>
+            <h1>Find work faster with guidance, tools, and real support.</h1>
+            <p class="hero-text">
+              JobBridge helps people discover roles that match their skills,
+              build stronger applications, and stay on track with a clear plan.
+            </p>
+            <div class="hero-actions">
+              <a class="btn primary" href="#finder">Start searching</a>
+              <a class="btn ghost" href="#resources">Explore resources</a>
+            </div>
+            <div class="hero-stats">
+              <div>
+                <h3>120+</h3>
+                <p>Curated roles refreshed weekly</p>
+              </div>
+              <div>
+                <h3>1:1</h3>
+                <p>Coaching for resumes and interviews</p>
+              </div>
+              <div>
+                <h3>4</h3>
+                <p>Step search plan to stay focused</p>
+              </div>
+            </div>
+          </div>
+          <div class="hero-card">
+            <h2>Weekly search plan</h2>
+            <ol>
+              <li>Define your target roles and keywords</li>
+              <li>Apply to 5 to 10 quality jobs</li>
+              <li>Network with 3 new contacts</li>
+              <li>Review progress and adjust</li>
+            </ol>
+            <a class="btn secondary" href="#support">Get a custom plan</a>
+          </div>
+        </div>
+      </section>
+
+      <section id="how" class="section">
+        <div class="container">
+          <div class="section-header">
+            <h2>How we help you land the right job</h2>
+            <p>
+              A clear system that helps you search smarter and stay motivated.
+            </p>
+          </div>
+          <div class="card-grid">
+            <article class="card">
+              <h3>Targeted job matching</h3>
+              <p>
+                Match your skills to roles and highlight the keywords employers
+                are searching for.
+              </p>
+            </article>
+            <article class="card">
+              <h3>Resume and portfolio review</h3>
+              <p>
+                Improve your resume, cover letter, and portfolio with practical
+                feedback.
+              </p>
+            </article>
+            <article class="card">
+              <h3>Interview preparation</h3>
+              <p>
+                Practice behavioral and technical questions with structured
+                guidance.
+              </p>
+            </article>
+            <article class="card">
+              <h3>Accountability coaching</h3>
+              <p>
+                Set weekly goals and track progress so you stay confident and
+                consistent.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="finder" class="section alt">
+        <div class="container">
+          <div class="section-header">
+            <h2>Find jobs that fit your goals</h2>
+            <p>Search our sample board and tailor it to your needs.</p>
+          </div>
+          <form id="job-search" class="search-form">
+            <div class="field">
+              <label for="keyword">Keyword</label>
+              <input
+                id="keyword"
+                name="keyword"
+                type="text"
+                placeholder="e.g. customer success, analyst"
+              />
+            </div>
+            <div class="field">
+              <label for="location">Location</label>
+              <input
+                id="location"
+                name="location"
+                type="text"
+                placeholder="e.g. remote, Denver"
+              />
+            </div>
+            <div class="field">
+              <label for="type">Job type</label>
+              <select id="type" name="type">
+                <option value="">Any</option>
+                <option value="Full-time">Full-time</option>
+                <option value="Part-time">Part-time</option>
+                <option value="Contract">Contract</option>
+              </select>
+            </div>
+            <div class="field actions">
+              <button class="btn primary" type="submit">Search jobs</button>
+              <button class="btn ghost" type="button" id="reset-search">
+                Show all
+              </button>
+            </div>
+          </form>
+          <div class="results-header">
+            <h3>Current openings</h3>
+            <p id="results-count">0 roles available</p>
+          </div>
+          <ul id="job-results" class="job-grid"></ul>
+          <p id="no-results" class="no-results" hidden>
+            No roles match your search yet. Try adjusting your filters.
+          </p>
+        </div>
+      </section>
+
+      <section id="resources" class="section">
+        <div class="container resource-grid">
+          <div>
+            <div class="section-header">
+              <h2>Resources to power your job search</h2>
+              <p>Use these free guides and checklists to stay organized.</p>
+            </div>
+            <div class="card-grid">
+              <article class="card">
+                <h3>Resume refresh checklist</h3>
+                <ul>
+                  <li>Clear summary with job keywords</li>
+                  <li>Metrics that show impact</li>
+                  <li>Recent achievements at the top</li>
+                </ul>
+              </article>
+              <article class="card">
+                <h3>Interview prep kit</h3>
+                <ul>
+                  <li>Answer bank for common questions</li>
+                  <li>Two minute career story</li>
+                  <li>Notes for each interview panelist</li>
+                </ul>
+              </article>
+              <article class="card">
+                <h3>Networking outreach</h3>
+                <ul>
+                  <li>Templates for cold outreach</li>
+                  <li>Follow up schedule</li>
+                  <li>Questions for informational chats</li>
+                </ul>
+              </article>
+            </div>
+          </div>
+          <aside class="tip-panel">
+            <h3>Daily focus</h3>
+            <p>
+              Use short, focused sessions. Consistent daily progress is more
+              effective than one long session each week.
+            </p>
+            <div class="tip-list">
+              <div>
+                <span class="label">Morning</span>
+                <p>Identify 3 roles and customize your resume.</p>
+              </div>
+              <div>
+                <span class="label">Afternoon</span>
+                <p>Apply and send 2 networking messages.</p>
+              </div>
+              <div>
+                <span class="label">Evening</span>
+                <p>Track updates and plan tomorrow.</p>
+              </div>
+            </div>
+          </aside>
+        </div>
+      </section>
+
+      <section id="support" class="section alt">
+        <div class="container support-grid">
+          <div>
+            <div class="section-header">
+              <h2>Get personalized job search support</h2>
+              <p>
+                Book a session with a coach to review your resume, job targets,
+                or interview plan.
+              </p>
+            </div>
+            <div class="card-grid">
+              <article class="card">
+                <h3>Resume review</h3>
+                <p>Detailed feedback with actionable edits.</p>
+              </article>
+              <article class="card">
+                <h3>Career clarity session</h3>
+                <p>Define roles and build a focused search strategy.</p>
+              </article>
+              <article class="card">
+                <h3>Interview practice</h3>
+                <p>Mock interview with feedback and next steps.</p>
+              </article>
+            </div>
+          </div>
+          <form class="contact-card" aria-label="Request support">
+            <h3>Request support</h3>
+            <label for="name">Full name</label>
+            <input id="name" name="name" type="text" placeholder="Your name" />
+            <label for="email">Email</label>
+            <input
+              id="email"
+              name="email"
+              type="email"
+              placeholder="you@example.com"
+            />
+            <label for="goal">What do you need help with?</label>
+            <textarea
+              id="goal"
+              name="goal"
+              rows="4"
+              placeholder="Tell us your goals"
+            ></textarea>
+            <button class="btn primary" type="submit">Send request</button>
+            <p class="form-note">
+              We reply within 2 business days with next steps.
+            </p>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-content">
+        <div>
+          <div class="logo">JobBridge</div>
+          <p>Helping people find meaningful work, faster.</p>
+        </div>
+        <div class="footer-links">
+          <a href="#finder">Job finder</a>
+          <a href="#resources">Guides</a>
+          <a href="#support">Coaching</a>
+        </div>
+        <div class="footer-meta">
+          <p>Email: hello@jobbridge.example</p>
+          <p>Phone: 555-0114</p>
+        </div>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
